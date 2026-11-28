@@ -194,9 +194,14 @@ When generating new IELTS reading passages and questions using this schema:
 4. For `summary_completion` and `sentence_completion`, ensure the bracketed numbers in the text strings (e.g., `[5]`) perfectly match the `question_number` in the `questions` array.
 5. Always format the `correct_answer` for completion types (Type D and Type E) as an **array of strings**, providing valid alternative formats or synonyms found strictly in the passage.
 
-
-
 {
+  "test_id": "cambridge_v18_test_1",
+  "test_title": "Academic Reading Practice Test 1",
+  "module": "reading",
+  "total_time_minutes": 60,
+  "total_questions": 40,
+  "passages": [
+    {
   "id": "passage_green_roofs",
   "module": "reading",
   "passage_number": 1,
@@ -746,12 +751,9 @@ When generating new IELTS reading passages and questions using this schema:
       "passage_reference": "C"
     }
   ]
-}
-
-
-
-
-    
+}  
   ]
 }
-
+   
+  ]
+}
