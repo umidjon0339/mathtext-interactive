@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Literata } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+// Inter for interface text, Literata (serif) for reading text — both cover Uzbek and Russian.
+const inter = Inter({ subsets: ["latin", "latin-ext", "cyrillic"] });
+const literata = Literata({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-literata" });
 
 export const metadata: Metadata = {
   title: "MathText Interactive",
@@ -15,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning className={literata.variable}>
       <body className={`${inter.className} antialiased`}>
         {children}
       </body>
