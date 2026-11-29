@@ -180,3 +180,56 @@ body {
   font-family: var(--font-sans);
   line-height: 1.5;
 }
+/* ============================================================
+   LESSON PAGES (derivatives, double integrals)
+   ============================================================ */
+html:has(.lesson-page) {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* One color per meaning: f, its slope f′, the tangent, rising, falling. */
+.lesson-page {
+  --d-f: #1f6fd1;
+  --d-df: #e0620d;
+  --d-tan: #1d1c1a;
+  --d-up: #2b8a3e;
+  --d-down: #d6336c;
+}
+
+.dark .lesson-page {
+  --d-f: #6aa8ff;
+  --d-df: #ff9a4d;
+  --d-tan: #e8e6e1;
+  --d-up: #69db7c;
+  --d-down: #f783ac;
+}
+
+.lesson-page .MafsView {
+  --mafs-bg: transparent;
+  --mafs-fg: var(--color-on-surface);
+  --mafs-origin-color: var(--color-outline);
+  --mafs-line-color: var(--color-outline-variant);
+  --grid-line-subdivision-color: var(--color-surface-container-high);
+  font-size: 0.8rem;
+}
+
+.lesson-page .MafsView text {
+  fill: var(--color-on-surface-variant);
+}
+
+/* On a scrolling page, a finger swiping over a graph should scroll the page;
+   only the draggable points capture touch. */
+.lesson-page .MafsView {
+  touch-action: pan-y;
+}
+.lesson-page .mafs-movable-point {
+  touch-action: none;
+}
